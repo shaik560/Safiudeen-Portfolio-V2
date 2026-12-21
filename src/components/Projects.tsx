@@ -191,7 +191,6 @@ export function Projects() {
                   transition={{ duration: 0.45, delay: idx * 0.05 }}
                 >
                   <div className="project-thumb">
-                    <span className="project-index">#0{idx + 1}</span>
                     <ProjectArt id={project.id} title={project.title} />
                   </div>
 

@@ -72,9 +72,9 @@ export function Hero() {
               UI/UX <span>Designer.</span>
             </h1>
             <p className="hero-bio">
-              I&apos;m <strong>Shaik Safiudeen</strong> from Tamil Nadu — currently
-              designing product dashboards at <strong>@Femtosoft</strong> and
-              crafting Framer &amp; React/Angular experiences.
+              I&apos;m <strong>Shaik Safiudeen</strong>, a UI/UX Designer crafting
+              research-backed web &amp; mobile products in <strong>Figma</strong>,{' '}
+              <strong>Framer</strong>, and seamless <strong>React &amp; Angular</strong> handoffs.
             </p>
             <div className="hero-actions">
               <a
